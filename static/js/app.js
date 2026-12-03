@@ -1,4 +1,4 @@
-/* CardVault front-end: routing, dashboard, scan workflow, contact management. */
+/* Business Card Scanner front-end: routing, dashboard, scan workflow, contact management. */
 (function () {
   "use strict";
 
@@ -131,7 +131,7 @@
     $$(".view").forEach((v) => (v.hidden = v.id !== `view-${view}`));
     $$("[data-route]").forEach((a) => a.classList.toggle("active", a.dataset.route === view));
     $("#pageTitle").textContent = TITLES[view];
-    document.title = `${TITLES[view]} – CardVault`;
+    document.title = `${TITLES[view]} – Business Card Scanner`;
     if (view !== "scan") closeCamera();
     if (view === "dashboard") loadDashboard();
     if (view === "contacts") { loadFilters(); loadContacts(); }

@@ -1,4 +1,4 @@
-# CardVault – Business Card Scanner & Contact Manager
+# Business Card Scanner & Contact Manager
 
 A mobile-friendly web app that scans visiting/business cards with your phone camera, extracts the contact details with OCR (or optional AI vision), and stores them in a SQLite database. You can search, edit, de-duplicate and export them to Excel or CSV.
 

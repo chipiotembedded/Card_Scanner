@@ -133,3 +133,9 @@ body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-
 .scan-cta h2 { font-size: 1.05rem; font-weight: 600; }
 .toast-area { z-index: 2100; }
 @media (max-width: 991px) { .toast-area { left: 0; right: 0; bottom: 76px !important; display: flex; flex-direction: column; align-items: center; } }
+/* Longer app name: keep it on one line */
+.brand { white-space: nowrap; font-size: 1.05rem; }
+.brand i { font-size: 1.35rem; }
+.sidebar .brand { margin: 0 4px 28px; font-size: 1rem; }
+.topbar .btn { white-space: nowrap; }
+@media (max-width: 359px) { .topbar .brand span { font-size: .92rem; } }
