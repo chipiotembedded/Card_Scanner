@@ -1,0 +1,9 @@
+Flask>=3.0,<4
+openpyxl>=3.1,<4
+Pillow>=10.0
+# Optional: AI vision extraction (enabled only when ANTHROPIC_API_KEY is set)
+anthropic>=1.0
+# Optional: self-signed HTTPS for testing the camera from a phone on your LAN
+cryptography>=42
+# Production WSGI server
+gunicorn>=22
