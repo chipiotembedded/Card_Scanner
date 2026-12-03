@@ -33,6 +33,6 @@ if __name__ == "__main__":
     args = parser.parse_args()
     app = create_app()
     scheme = "https" if args.https else "http"
-    print(f"\n  Card Scanner running at {scheme}://localhost:{args.port}")
+    print(f"\n  Card Scanner running at {scheme}://127.0.0.1:{args.port}")
     print(f"  On your phone (same Wi-Fi): {scheme}://{lan_ip()}:{args.port}\n")
     app.run(host=args.host, port=args.port, debug=args.debug, ssl_context="adhoc" if args.https else None)

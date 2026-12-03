@@ -34,7 +34,7 @@ pip install -r requirements.txt
 python run.py
 ```
 
-Open http://localhost:5000. Browsers only allow the camera on HTTPS or `localhost`.
+Open http://127.0.0.1:5000. Browsers only allow the camera on HTTPS or on this computer itself.
 
 ### Using it from your phone (same Wi-Fi)
 
