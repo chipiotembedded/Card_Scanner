@@ -139,3 +139,7 @@ body { font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-
 .sidebar .brand { margin: 0 4px 28px; font-size: 1rem; }
 .topbar .btn { white-space: nowrap; }
 @media (max-width: 359px) { .topbar .brand span { font-size: .92rem; } }
+/* Scan page action row: normal flow (no floating bar), one line per button */
+.sticky-actions { position: static !important; }
+.sticky-actions .btn { white-space: nowrap; }
+@media (max-width: 991px) { .sticky-actions .btn { flex: 1 1 0; font-size: 1rem; padding: .7rem .5rem; } }
